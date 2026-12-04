@@ -25,7 +25,7 @@ function Main3() {
                                 <button className='btn btn-solid theme-danger'>Get Started
                                     <div className='btn1'>
                                         <svg viewBox="0 0 24 24" width="24" height="24" data-icon="ChevronRightMedium" data-icon-id="_r_4_" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" role="img">
-                                            <path fill="currentColor" fill-rule="evenodd" d="m15.586 12-7.293 7.293 1.414 1.414 8-8a1 1 0 0 0 0-1.414l-8-8-1.414 1.414z" clip-rule="evenodd"></path>
+                                            <path fill="currentColor" fillRule="evenodd" d="m15.586 12-7.293 7.293 1.414 1.414 8-8a1 1 0 0 0 0-1.414l-8-8-1.414 1.414z" clipRule="evenodd"></path>
                                         </svg>
                                     </div>
                                 </button>

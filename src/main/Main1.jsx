@@ -25,8 +25,8 @@ function Main1() {
                                                     <span className='span-img'></span>
                                                 </div>
                                                 <select name="LanguageSelect" id="selectlang">
-                                                    <option lang="en" label="English" value="en-IN" selected="">English</option>
-                                                    <option value="hi-IN">हिन्दी</option>
+                                                    <option selected>English</option>
+                                                    <option >हिन्दी</option>
                                                 </select>
                                                 <div className="lang-down"></div>
                                             </div>
