@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 function Main1() {
   return (
@@ -34,7 +35,7 @@ function Main1() {
                                     </span>
                                 </div>
                                 <div className='header2-2-2'>
-                                    <a href="" className='sign'>Sign In</a>
+                                    <Link to="/signin" className='link'><a href="" className='sign'>Sign In</a></Link>
                                 </div>
                             </div>
                         </div>

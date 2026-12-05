@@ -1,15 +1,19 @@
 import { useState } from 'react'
-import First from './First'
-import Second from './Second'
+import Frontview from './Frontview'
+import { createBrowserRouter, RouterProvider } from 'react-router-dom'
+import Signup from './signup page/Signup'
 
 function App() {
 
+  const router = createBrowserRouter([
+    {path:"/", element: <Frontview/>},
+    {path:"/home", element: <Frontview/>},
+    {path:"/signin", element: <Signup/>}
+  ])
+
   return (
     <>
-    <div className="main">
-      <First/>
-      <Second/>
-    </div>
+    <RouterProvider router={router}></RouterProvider>
     </>
   )
 }

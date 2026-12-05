@@ -65,62 +65,114 @@
         }
     ],
 
-    "collection": [
+    "info": [
         {
             "id": "1",
-            "head3": "Enjoy on your TV",
-            "para": "Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more."
+            "name": "FAQ",
+            "link": "https://help.netflix.com/support/412"
         },
         {
             "id": "2",
-            "head3": "Download your shows to watch offline",
-            "para": "Save your favourites easily and always have something to watch."
+            "name": "Help Centre",
+            "link": "https://help.netflix.com"
         },
         {
             "id": "3",
-            "head3": "Watch everywhere",
-            "para": "Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV."
+            "name": "Account",
+            "link": "/youraccount"
         },
         {
             "id": "4",
-            "head3": "Create profiles for kids",
-            "para": "Send kids on adventures with their favourite characters in a space made just for them — free with your membership."
-        }
-    ],
-
-    "questions": [
-        {
-            "id": "1",
-            "question": "What is Netflix?",
-            "answerfirst": "Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries and more – on thousands of internet-connected devices.",
-            "answersecond": "You can watch as much as you want, whenever you want, without a single ad – all for one low monthly price. There's always something new to discover, and new TV shows and movies are added every week!"
-        },
-        {
-            "id": "2",
-            "question": "How much does Netflix cost?",
-            "answerfirst": "Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₹149 to ₹649/month."
-        },
-        {
-            "id": "3",
-            "question": "Where can I watch?",
-            "answerfirst": " Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device that offers the Netflix app, including smart TVs, smartphones, tablets, streaming media players and game consoles.",
-            "answersecond": "You can also download your favourite shows with the iOS, Android, or Windows 10 app. Use downloads to watch while you're on the go and without an internet connection. Take Netflix with you anywhere."
-        },
-        {
-            "id": "4",
-            "question": "How do I cancel?",
-            "answerfirst": "Netflix is flexible. There are no pesky contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime."
+            "name": "Media Centre",
+            "link": "https://media.netflix.com/"
         },
         {
             "id": "5",
-            "question": "Netflix is flexible. There are no pesky contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.",
-            "answerfirst": "Netflix has an extensive library of feature films, documentaries, TV shows, anime, award-winning Netflix originals, and more. Watch as much as you want, anytime you want."
+            "name": "Investor Relations",
+            "link": "http://ir.netflix.com/"
         },
         {
             "id": "6",
-            "question": "Is Netflix good for kids?",
-            "answerfirst": "The Netflix Kids experience is included in your membership to give parents control while kids enjoy family-friendly TV shows and films in their own space.",
-            "answersecond":"Kids profiles come with PIN-protected parental controls that let you restrict the maturity rating of content kids can watch and block specific titles you don’t want kids to see."
+            "name": "Jobs",
+            "link": "https://jobs.netflix.com/jobs"
+        },
+        {
+            "id": "7",
+            "name": "Ways to Watch",
+            "link": "/watch"
+        },
+        {
+            "id": "8",
+            "name": "Terms of Use",
+            "link": "https://help.netflix.com/legal/termsofuse"
+        },
+        {
+            "id": "9",
+            "name": "Privacy",
+            "link": "https://help.netflix.com/legal/privacy"
+        },
+        {
+            "id": "10",
+            "name": "Cookie Preferences",
+            "link": "#"
+        },
+        {
+            "id": "11",
+            "name": "Corporate Information",
+            "link": "https://help.netflix.com/legal/corpinfo"
+        },
+        {
+            "id": "12",
+            "name": "Contact Us",
+            "link": "https://help.netflix.com/contactus"
+        },
+        {
+            "id": "13",
+            "name": "Speed Test",
+            "link": "https://fast.com"
+        },
+        {
+            "id": "14",
+            "name": "Legal Notices",
+            "link": "https://help.netflix.com/legal/notices"
+        },
+        {
+            "id": "15",
+            "name": "Only on Netflix",
+            "link": "https://www.netflix.com/in/browse/genre/839338"
+        }
+    ],
+
+    "in-fo": [
+        {
+            "id": "1",
+            "name": "FAQ",
+            "link": "https://help.netflix.com/support/412"
+        },
+        {
+            "id": "2",
+            "name": "Help Centre",
+            "link": "https://help.netflix.com"
+        },
+        {
+            "id": "3",
+            "name": "Terms of Use",
+            "link": "https://help.netflix.com/legal/termsofuse"
+        },
+        {
+            "id": "4",
+            "name": "Privacy",
+            "link": "https://help.netflix.com/legal/privacy"
+        },
+        {
+            "id": "5",
+            "name": "Cookie Preferences",
+            "link": "#"
+        },
+        {
+            "id": "6",
+            "name": "Corporate Information",
+            "link": "https://help.netflix.com/legal/corpinfo"
         }
     ]
 }
